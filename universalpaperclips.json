@@ -1,0 +1,8 @@
+{
+  "name": "Universal Paperclips",
+  "description": "Get all the paperclips",
+  "author": "Frank Lantz",
+  "version": "1.0",
+  "image": "https://raw.githubusercontent.com/rainS-IM/bppimages/refs/heads/main/unioversalpaperclips.jpg",
+  "html": "https://cdn.jsdelivr.net/gh/rains-im/BrightPath/upaperclips.html"
+}

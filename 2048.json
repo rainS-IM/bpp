@@ -1,0 +1,8 @@
+{
+  "name": "2048",
+  "description": "Get as many of the number",
+  "author": "Gabriele Cirulli",
+  "version": "1.0",
+  "image": "https://raw.githubusercontent.com/rainS-IM/bppimages/refs/heads/main/2048.webp",
+  "html": "https://raw.githubusercontent.com/gn-math/html/main//114-fix2.html"
+}

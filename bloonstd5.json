@@ -1,0 +1,8 @@
+{
+  "name": "Bloons TD 5",
+  "description": "Tower defense game",
+  "author": "Ninja Kiwi",
+  "version": "1.0",
+  "image": "https://raw.githubusercontent.com/rainS-IM/bppimages/refs/heads/main/bloonstd5.avif",
+  "html": "https://raw.githubusercontent.com/gn-math/html/main//75-fix3.html"
+}
